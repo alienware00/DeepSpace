@@ -1,34 +1,143 @@
-DeepSpace – StarViewer Privacy Policy
-Effective: July 29, 2026
+PRIVACY POLICY
+DeepSpace — Star & Planet Viewer
+Effective: July 14, 2026
 
-Overview
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-DeepSpace – StarViewer is designed to work entirely on your device. We do not collect, transmit, or store any personal data on external servers.
+THE SHORT VERSION
 
-Location
+DeepSpace does not collect, store, or transmit any personal
+data. Everything the app needs to work stays on your device.
+No accounts. No tracking. No analytics.
 
-The app requests access to your device's location to calculate the positions of stars, planets, and the Moon relative to where you are standing. Your location is used only in real time for this calculation and is never stored, shared, or transmitted off your device.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Motion & Sensors
+OVERVIEW
 
-The app uses your device's gyroscope and accelerometer to orient the star map as you move your phone. This sensor data is processed locally on your device and is never recorded or transmitted.
+DeepSpace is a star and planet viewer that uses your device's
+sensors to show you the night sky in real time. This policy
+explains what data the app accesses, why, and what happens
+to it.
 
-Notifications
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-If you enable notifications, the app will alert you to upcoming celestial events (such as planetary oppositions or lunar perigee). These notifications are scheduled entirely on your device. No account or personal information is required to use this feature.
+DATA WE ACCESS
 
-Observation Journal
+Location (On-Device Only)
+DeepSpace requests approximate location (city-level accuracy,
+±1 km) to calculate Local Sidereal Time and convert star and
+planet catalog coordinates into your local horizon directions
+(azimuth and altitude). Your location is used exclusively for
+this math. Your live location is never sent to any server and
+never shared with any third party. It is not written to disk,
+except that if you choose to save a stargazing journal entry,
+that observation's coordinates may be stored locally on your
+device as part of the entry (see "Observation Journal" below).
+Location access requires your explicit permission and can be
+revoked at any time in iOS Settings.
 
-Any notes or observations you save in the journal are stored locally on your device using Apple's standard storage. This data is never uploaded, shared, or accessible to us.
+Device Motion & Orientation (On-Device Only)
+DeepSpace uses your device's gyroscope and motion sensors to
+orient the star map as you move your phone. This data is
+processed in real time for rendering only; it is never stored,
+logged, or transmitted.
 
-Third-Party Services
+Local Notifications (On-Device Only)
+If you enable alerts for celestial events (planetary
+oppositions, supermoons, etc.), DeepSpace schedules
+notifications directly on your device using iOS's local
+notification system. No notification content, schedule, or
+preference is sent to any server. Notification permission can
+be revoked at any time in iOS Settings.
 
-DeepSpace – StarViewer does not use any third-party analytics, advertising SDKs, or tracking frameworks. No data is shared with any third party.
+App Settings (On-Device Only)
+Your preferences — field of view, constellation overlay, pan
+direction, distance units, and notification watch list — are
+saved locally in iOS's standard on-device storage (UserDefaults).
+This data never leaves your device.
 
-Children
+Observation Journal (On-Device Only)
+If you use the journal to log your stargazing observations, the
+entries you create — including the object observed, the date,
+your notes, ratings, and optionally the coordinates of your
+observing location — are saved only in the app's local storage
+on your device. Journal data is never uploaded, synced, or
+shared with anyone, and you can edit or delete any entry at any
+time within the app.
 
-The app does not knowingly collect any information from children or any user.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Contact
+DATA WE DO NOT COLLECT
 
-If you have questions about this policy, contact us at alexgarlock@gmail.com.
+- No personal identifiers (name, email, Apple ID, device ID)
+- No usage analytics or crash reports sent to any server
+- No advertising identifiers or ad tracking
+- No user accounts or registration
+- No purchase history or payment data
+- No contacts, photos, microphone, or camera access
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THIRD-PARTY SERVICES
+
+DeepSpace does not integrate any third-party SDKs, analytics
+frameworks, advertising networks, or cloud services. The app
+makes no network requests during normal operation.
+
+Star, planet, Moon, and deep-sky positions are computed from
+public-domain astronomical data and standard published
+algorithms (Jean Meeus, Astronomical Algorithms, 2nd ed.).
+
+All of this data is bundled inside the app at build time.
+No data is fetched from external servers at runtime.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DATA SHARING
+
+We do not sell, rent, trade, or share any data with any third
+party — because we do not collect any data in the first place.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHILDREN'S PRIVACY
+
+DeepSpace does not knowingly collect any information from
+anyone, including children under 13. The app contains no
+data-collection mechanisms of any kind.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DATA RETENTION
+
+Settings stored locally persist until you delete the app or
+clear its data via iOS Settings → General → iPhone/iPad
+Storage → DeepSpace → Delete App. No data is retained by us
+because no data is collected by us.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YOUR RIGHTS
+
+Because DeepSpace does not collect or store personal data on
+any server, there is no data for us to provide, correct, or
+delete on your behalf. Your device's data is entirely under
+your control through iOS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHANGES TO THIS POLICY
+
+If this policy changes materially, we will update the effective
+date above and note the change in the App Store release notes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CONTACT
+
+Questions about this policy?
+Email: alexgarlock@gmail.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+© 2026 DeepSpace — Star & Planet Viewer. All rights reserved.
